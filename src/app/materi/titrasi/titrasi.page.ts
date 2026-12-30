@@ -1,15 +1,13 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+import { FigureComponent } from '../../figure.component';
+import { PageComponent } from '../../page.component';
 
 @Component({
   selector: 'app-titrasi',
+  imports: [PageComponent, RouterLink, FigureComponent],
   templateUrl: './titrasi.page.html',
-  styleUrls: ['./titrasi.page.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class TitrasiPage implements OnInit {
-
-  constructor() { }
-
-  ngOnInit() {
-  }
-
-}
+export class TitrasiPage {}

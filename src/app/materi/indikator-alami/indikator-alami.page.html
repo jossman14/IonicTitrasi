@@ -1,55 +1,27 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-menu-button></ion-menu-button>
-    </ion-buttons>
-    <ion-title>Indikator Alami</ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content>
-  <div class="container">
-    <div class="row">
-      <div class="col">
-        <h4 class="text-center">Indikator Alami</h4>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col">
-        <ion-img
-          src="https://cdn.imgpaste.net/2020/03/02/oYGhs.png"
-          class="img-thumbnail"
-        ></ion-img>
-        <h6 class="text-center text-capitalize">Gambar indikator alami</h6>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col">
-        <div class="card p-3">
-          <p class="text-justify">
-            Indikator alami dapat kita peroleh di sekitar kita. Hampir semua
-            bahan alam mengandung senyawa flavonoid, salah satunya adalah
-            antosianin. Antosianin merupakan kelompok pigmen yang memiliki warna
-            merah sampai biru yang tersebar luas pada tanaman, penampilan ini
-            menunjukkan adanya pewarna alami. Pewarna alami dapat digunakan
-            sebagai indikator karena dapat merubah warna pada suasana asam dan
-            basa meskipun kadang-kadang perubahan warnanya kurang jelas atau
-            hampir mirip untuk perubahan pH tertentu. Hal ini dikarenakan
-            perubahan warna dipengaruh oleh kestabilan antosianin.
-          </p>
-          <p class="text-justify">
-            Faktor-faktor yang mempengaruhi kestabilan antosianin adalah kondisi
-            pH, cahaya, suhu dan kodisi pelarut saat ekstraksi. Oleh karena itu,
-            hanya beberapa bahan alam saja yang sering digunakan, seperti
-            kunyit, bunga sepatu, kol merah dan bunga hydrangea. Bahan-bahan
-            alam tersebut diekstrak sampai diperoleh sarinya untuk dipakai
-            sebagai indikator. Indikator alami dapat dibuat dari bagian tanaman
-            yang berwarna, baik itu bagian daun, batang maupun bunga. Indikator
-            alami termasuk indikator tunggal yang hanya dapat membedakan larutan
-            bersifat asam atau basa, namun tidak dapat menentukan pH dan pOH.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</ion-content>
+<app-page heading="Indikator Alami" back="/materi">
+  <app-figure
+    caption="Contoh indikator alami"
+    src="assets/img/indikator-alami.svg"
+    alt="Kunyit: kuning dalam asam, merah kecokelatan dalam basa. Bunga sepatu: merah dalam asam, hijau dalam basa. Kol merah: merah muda dalam asam, hijau dalam basa."
+  />
+  <p>
+    Indikator alami dapat kita peroleh di sekitar kita. Banyak bahan alam mengandung senyawa flavonoid, salah satunya
+    antosianin, yaitu kelompok pigmen berwarna merah sampai biru yang tersebar luas pada tanaman. Kunyit mengandung
+    pigmen lain, yaitu kurkumin, yang juga dapat dipakai sebagai indikator.
+  </p>
+  <p>
+    Pewarna alami dapat digunakan sebagai indikator karena berubah warna pada suasana asam dan basa, meskipun kadang
+    perubahannya kurang jelas atau hampir mirip pada pH tertentu. Hal ini dipengaruhi oleh kestabilan pigmennya.
+  </p>
+  <p>
+    Faktor yang memengaruhi kestabilan antosianin adalah pH, cahaya, suhu, dan kondisi pelarut saat ekstraksi. Karena
+    itu hanya beberapa bahan alam yang sering dipakai, seperti kunyit, bunga sepatu, kol merah, dan bunga hydrangea.
+    Bahan tersebut diekstrak sampai diperoleh sarinya. Indikator alami dapat dibuat dari bagian tanaman yang berwarna,
+    baik daun, batang, maupun bunga.
+  </p>
+  <p>
+    Indikator alami umumnya dipakai untuk membedakan larutan bersifat asam atau basa, bukan untuk menentukan harga pH
+    atau pOH secara tepat.
+  </p>
+  <p><a class="action" routerLink="/materi/indikator-buatan">Lanjut: indikator buatan</a></p>
+</app-page>

@@ -1,15 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+import { PageComponent } from '../../page.component';
 
 @Component({
   selector: 'app-titik-ekuivalen',
+  imports: [PageComponent, RouterLink],
   templateUrl: './titik-ekuivalen.page.html',
-  styleUrls: ['./titik-ekuivalen.page.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class TitikEkuivalenPage implements OnInit {
-
-  constructor() { }
-
-  ngOnInit() {
-  }
-
-}
+export class TitikEkuivalenPage {}

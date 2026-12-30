@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<style>.bg{fill:#fff;stroke:#d3dedc;stroke-width:3}
+.ink{stroke:#2f474e;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.thin{stroke:#2f474e;stroke-width:3;stroke-linecap:round;fill:none}
+.lead{stroke:#6b8087;stroke-width:3;stroke-linecap:round;fill:none}
+.glass{fill:#eef6f7}
+.water{fill:#cfe4ea}
+.metal{fill:#6d848b}
+.dark{fill:#3f565d}
+.paper{fill:#fbfaf5;stroke:#9fb0b4;stroke-width:3}
+.bench{stroke:#9fb0b4;stroke-width:6;stroke-linecap:round}
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#13252b;font-size:42px}
+.b{font-weight:700}
+@media (prefers-color-scheme:dark){
+.bg{fill:#17262b;stroke:#2c3d42}
+.ink,.thin{stroke:#c3d5d8}
+.lead{stroke:#8ba2a8}
+.glass{fill:#1e3238}
+.water{fill:#33535e}
+.metal{fill:#8aa0a6}
+.dark{fill:#b4c6ca}
+.paper{fill:#e8eeec;stroke:#8ba2a8}
+.bench{stroke:#4c646b}
+text{fill:#e8f0ef}
+}</style>
+<rect class="bg" x="2" y="2" width="1196" height="896" rx="32"/>
+<path class="bench" d="M60 820H1140"/>
+<path class="glass" d="M410 200V158H490V200C490 260 590 270 590 360V780Q590 812 558 812H342Q310 812 310 780V360C310 270 410 260 410 200Z"/>
+<clipPath id="botol"><path d="M410 200V158H490V200C490 260 590 270 590 360V780Q590 812 558 812H342Q310 812 310 780V360C310 270 410 260 410 200Z"/></clipPath><rect class="water" x="310" y="268" width="280" height="544" clip-path="url(#botol)"/>
+<path class="ink" d="M410 200V158H490V200C490 260 590 270 590 360V780Q590 812 558 812H342Q310 812 310 780V360C310 270 410 260 410 200Z"/>
+<rect fill="#b3195f" x="398" y="96" width="104" height="66" rx="10"/>
+<path stroke="#fff" stroke-opacity=".5" stroke-width="5" d="M424 108V150M450 108V150M476 108V150"/>
+<rect class="paper" x="322" y="400" width="256" height="320" rx="8"/>
+<path fill="#0f5e63" d="M322 408q0-8 8-8h240q8 0 8 8v100H322Z"/>
+<text x="450" y="449" text-anchor="middle" style="fill:#fff;font-size:40px;font-weight:800">CUKA</text>
+<text x="450" y="493" text-anchor="middle" style="fill:#fff;font-size:40px;font-weight:800">MAKAN</text>
+<text x="450" y="570" text-anchor="middle" style="fill:#13252b;font-size:32px;font-weight:600">asam asetat</text>
+<text x="450" y="680" text-anchor="middle" style="fill:#b3195f;font-size:104px;font-weight:800">4%</text>
+<path class="glass" d="M730 520V790Q730 812 752 812H908Q930 812 930 790V520Z"/>
+<path class="water" d="M730 640H930V790Q930 812 908 812H752Q730 812 730 790Z"/>
+<path class="thin" d="M730 640H930"/>
+<path class="ink" d="M720 520H730V790Q730 812 752 812H908Q930 812 930 790V520H940"/>
+<path class="thin" d="M888 580H930M906 620H930M888 660H930M906 700H930M888 740H930"/>
+</svg>

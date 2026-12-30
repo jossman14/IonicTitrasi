@@ -1,10 +1,73 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-menu-button></ion-menu-button>
-    </ion-buttons>
-    <ion-title>kalkulator</ion-title>
-  </ion-toolbar>
-</ion-header>
+<app-page heading="Kalkulator Titrasi" bar="Kalkulator">
+  <p>Di titik ekuivalen berlaku <strong>M × V × n (asam) = M × V × n (basa)</strong>.</p>
 
-<ion-content> </ion-content>
+  <form class="panel" (submit)="$event.preventDefault()" aria-label="Hitung titik ekuivalen">
+    <div class="fields">
+      <label class="field wide">
+        <span>Yang dicari</span>
+        <select (change)="chooseUnknown($event)">
+          @for (field of fields; track field.key) {
+            <option [value]="field.key" [selected]="field.key === unknown()">{{ field.label }}</option>
+          }
+        </select>
+      </label>
+      @for (input of inputs(); track input.key) {
+        <div class="field">
+          <label [for]="input.key">{{ input.label }} ({{ input.unit }})</label>
+          <input
+            [id]="input.key"
+            type="text"
+            inputmode="decimal"
+            autocomplete="off"
+            [value]="input.text"
+            [attr.aria-invalid]="input.error ? true : null"
+            [attr.aria-describedby]="input.error ? input.key + '-error' : null"
+            (input)="set(input.key, $event)"
+          />
+          @if (input.error) {
+            <span class="field-error" [id]="input.key + '-error'">{{ input.error }}</span>
+          }
+        </div>
+      }
+      <label class="field">
+        <span>n asam (jumlah H⁺)</span>
+        <select (change)="set('acidN', $event)">
+          @for (n of ['1', '2', '3']; track n) {
+            <option [value]="n" [selected]="n === raw().acidN">{{ n }}</option>
+          }
+        </select>
+      </label>
+      <label class="field">
+        <span>n basa (jumlah OH⁻)</span>
+        <select (change)="set('baseN', $event)">
+          @for (n of ['1', '2', '3']; track n) {
+            <option [value]="n" [selected]="n === raw().baseN">{{ n }}</option>
+          }
+        </select>
+      </label>
+    </div>
+    <p class="small">Contoh n: HCl 1, H₂SO₄ 2, H₃PO₄ 3; NaOH 1, Ca(OH)₂ 2.</p>
+    <p class="actions">
+      <button type="button" class="action" (click)="fillExample()">Isi contoh</button>
+      <button type="button" class="action" (click)="clear()">Kosongkan</button>
+    </p>
+  </form>
+
+  <div aria-live="polite">
+    @if (result(); as r) {
+      <div class="notice" [class.ok]="!r.implausible" [class.error]="r.implausible" data-testid="result">
+        <p class="result-value">{{ r.label }} = {{ r.value }} {{ r.unit }}</p>
+        <p class="small">{{ r.acid }} (asam) = {{ r.base }} (basa)</p>
+        @if (r.implausible) {
+          <p>Hasilnya di luar batas yang masuk akal. Periksa lagi angka dan satuannya.</p>
+        }
+      </div>
+    } @else {
+      <p class="notice">Isi semua kolom dengan angka lebih dari nol untuk melihat hasilnya.</p>
+    }
+  </div>
+
+  <h2>pH titik ekuivalen dan kurva</h2>
+  <p class="small">Untuk asam dan basa bervalensi satu (n = 1).</p>
+  <app-titration-lab />
+</app-page>

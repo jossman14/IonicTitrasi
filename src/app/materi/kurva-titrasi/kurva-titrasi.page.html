@@ -1,57 +1,31 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-menu-button></ion-menu-button>
-    </ion-buttons>
-    <ion-title>Kurva Titrasi Asam Basa</ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content>
-  <div class="container">
-    <div class="row">
-      <div class="col">
-        <h4 class="text-container">Kurva Titrasi</h4>
-      </div>
-      <div class="row">
-        <div class="col">
-          <div class="card m-3 p-3">
-            <p class="text-justify">
-              Anda tentu sudah mengetahui bahwa pH akan naik jika suatu larutan
-              asam ditetesi dengan basa. Sebaliknya, jika larutan basa ditetesi
-              dengan larutan asam, maka pH larutan akan turun.Grafik yang
-              menyatakan perubahan pH pada titrasi asam dengan basa dan
-              sebaliknya disebut kurva titrasi. Bagaimanakah bentuk kurva
-              titrasi tersebut?
-            </p>
-            <p class="text-justify">
-              Bentuk kurva titrasi tergantung pada kekuatan asam dan basa yang
-              direaksikan. Ada tiga jenis titrasi, yaitu :
-              <a
-                class="btn btn-primary mt-2"
-                routerLink="/materi/titrasi"
-                routerDirection="root"
-                >Titrasi asam kuat dengan basa kuat</a
-              >
-              <a
-                class="btn btn-primary mt-2"
-                routerLink="/materi/titrasi"
-                routerDirection="root"
-                >Titrasi asam lemah dengan basa kuat</a
-              >
-              <a
-                class="btn btn-primary mt-2"
-                routerLink="/materi/titrasi"
-                routerDirection="root"
-                >Titrasi asam kuat dengan basa lemah</a
-              >
-              <!-- <ion-button>Titrasi asam kuat dengan basa kuat</ion-button>
-              <ion-button>Titrasi asam lemah dengan basa kuat</ion-button>
-              <ion-button>Titrasi asam kuat dengan basa lemah</ion-button> -->
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
+<app-page heading="Kurva Titrasi Asam Basa" bar="Kurva Titrasi" back="/materi">
+  <p>
+    pH akan naik jika suatu larutan asam ditetesi dengan basa. Sebaliknya, jika larutan basa ditetesi dengan larutan
+    asam, pH larutan akan turun. Grafik yang menyatakan perubahan pH selama titrasi disebut kurva titrasi.
+  </p>
+  <p>Bentuk kurva bergantung pada kekuatan asam dan basa yang direaksikan. Pilih jenisnya:</p>
+  <div class="actions" role="group" aria-label="Jenis titrasi">
+    @for (option of types; track option.value) {
+      <button type="button" class="action" [attr.aria-pressed]="option.value === type()" (click)="type.set(option.value)">
+        {{ option.label }}
+      </button>
+    }
   </div>
-</ion-content>
+  <p>
+    @switch (type()) {
+      @case ('sa-sb') {
+        pH awal sangat rendah, melonjak tajam di sekitar titik ekuivalen, dan titik ekuivalennya tepat pH 7 (25 °C).
+      }
+      @case ('wa-sb') {
+        pH awal lebih tinggi daripada asam kuat, ada daerah penyangga yang landai, dan titik ekuivalennya di atas pH 7
+        karena anion asam lemah terhidrolisis. Di setengah volume ekuivalen, pH sama dengan pKa.
+      }
+      @case ('wb-sa') {
+        Kurvanya turun. Titik ekuivalennya di bawah pH 7 karena kation basa lemah terhidrolisis. Di setengah volume
+        ekuivalen, pOH sama dengan pKb.
+      }
+    }
+  </p>
+  <h2>Kurva interaktif</h2>
+  <app-titration-lab [(type)]="type" />
+</app-page>

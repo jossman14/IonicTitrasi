@@ -1,45 +1,14 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-menu-button></ion-menu-button>
-    </ion-buttons>
-    <ion-title>Materi</ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content>
-  <div class="container">
-    <div class="row">
-      <div class="col">
-        <h4 class="text-center">Materi</h4>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col text-center">
-        <ion-button routerLink="/materi/pengenalan" routerDirection="root"
-          >Pengenalan</ion-button
-        >
-      </div>
-      <div class="col text-center">
-        <ion-button routerLink="/materi/indikator-as-ba" routerDirection="root"
-          >Indikator Asam Basa</ion-button
-        >
-      </div>
-      <div class="col text-center">
-        <ion-button routerLink="/materi/kurva-titrasi" routerDirection="root"
-          >Kurva itrasi Asam Basa</ion-button
-        >
-      </div>
-      <div class="col text-center">
-        <ion-button routerLink="/materi/praktikum" routerDirection="root"
-          >Praktikum</ion-button
-        >
-      </div>
-    </div>
-    <div class="col text-center">
-      <ion-button routerLink="/materi/video" routerDirection="root"
-        >Video</ion-button
-      >
-    </div>
-  </div>
-</ion-content>
+<app-page heading="Materi">
+  <p class="lead">Baca berurutan dari atas, atau langsung pilih topik yang kamu cari.</p>
+  <ol class="path">
+    <li><a routerLink="/materi/pengenalan">Pengenalan</a><span>Mengapa kadar cuka bisa diperiksa.</span></li>
+    <li><a routerLink="/materi/titrasi">Titrasi</a><span>Larutan standar dan cara kerjanya.</span></li>
+    <li><a routerLink="/materi/titik-ekuivalen">Titik Ekuivalen</a><span>Bedanya dengan titik akhir titrasi.</span></li>
+    <li><a routerLink="/materi/indikator-as-ba">Indikator Asam Basa</a><span>Tabel trayek pH dan warna.</span></li>
+    <li><a routerLink="/materi/indikator-alami">Indikator Alami</a><span>Antosianin dan kurkumin.</span></li>
+    <li><a routerLink="/materi/indikator-buatan">Indikator Buatan</a><span>Lakmus, indikator universal, pH meter.</span></li>
+    <li><a routerLink="/materi/kurva-titrasi">Kurva Titrasi Asam Basa</a><span>Geser volume titran dan lihat pH.</span></li>
+    <li><a routerLink="/materi/praktikum">Praktikum</a><span>Alat, keselamatan, dan langkah kerja.</span></li>
+    <li><a routerLink="/materi/video">Video</a><span>Belum tersedia.</span></li>
+  </ol>
+</app-page>

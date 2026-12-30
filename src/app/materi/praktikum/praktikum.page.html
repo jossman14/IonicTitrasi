@@ -1,10 +1,99 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-menu-button></ion-menu-button>
-    </ion-buttons>
-    <ion-title>Praktikum</ion-title>
-  </ion-toolbar>
-</ion-header>
+<app-page heading="Praktikum: Kadar Asam Asetat dalam Cuka" bar="Praktikum" back="/materi">
+  <p class="lead">
+    Tujuan: menentukan kadar asam asetat (CH₃COOH) dalam cuka makan dengan larutan standar NaOH, lalu membandingkannya
+    dengan label botol.
+  </p>
+  <p class="notice">Praktikum dilakukan di laboratorium dengan pendampingan guru.</p>
 
-<ion-content> </ion-content>
+  <h2>Keselamatan</h2>
+  <ul class="checklist">
+    <li>Pakai kacamata pelindung, jas laboratorium, dan sarung tangan. Ikat rambut panjang.</li>
+    <li>NaOH bersifat korosif. Jika kena kulit, bilas dengan air mengalir sedikitnya 15 menit.</li>
+    <li>Jika kena mata, bilas segera dengan air mengalir dan laporkan ke guru.</li>
+    <li>Isi pipet dengan bola hisap, jangan pernah dengan mulut.</li>
+    <li>Isi buret pada posisi lebih rendah dari mata, lalu lepaskan corong sebelum titrasi.</li>
+    <li>Jangan makan atau minum di laboratorium, termasuk cuka yang diuji.</li>
+    <li>Buang sisa larutan sesuai petunjuk guru dan cuci tangan setelah selesai.</li>
+  </ul>
+
+  <h2>Alat</h2>
+  <ul>
+    <li>Buret 50 mL, statif, dan klem</li>
+    <li>Labu erlenmeyer 250 mL (3 buah)</li>
+    <li>Pipet volume 10 mL dan 25 mL beserta bola hisap</li>
+    <li>Labu ukur 100 mL</li>
+    <li>Corong, gelas kimia, pipet tetes, botol semprot</li>
+    <li>Kertas putih sebagai alas erlenmeyer</li>
+  </ul>
+
+  <h2>Bahan</h2>
+  <ul>
+    <li>Larutan NaOH 0,1 M yang konsentrasinya sudah distandarisasi</li>
+    <li>Cuka makan berlabel kadar sekitar 4-5%</li>
+    <li>Indikator fenolftalein</li>
+    <li>Akuades</li>
+  </ul>
+  <p class="small">
+    Cuka yang labelnya jauh lebih pekat (misalnya 25%) harus diencerkan lebih banyak agar volume NaOH tidak melebihi
+    isi buret.
+  </p>
+
+  <h2>Langkah kerja</h2>
+  <ol class="steps">
+    <li>Pipet 10 mL cuka ke labu ukur 100 mL, tambahkan akuades sampai tanda batas, lalu kocok (pengenceran 10 kali).</li>
+    <li>Cuci buret, lalu bilas dengan sedikit larutan NaOH.</li>
+    <li>Isi buret dengan NaOH dan keluarkan gelembung udara di ujungnya.</li>
+    <li>Catat volume awal. Baca bagian bawah meniskus, sejajar mata, sampai dua angka desimal.</li>
+    <li>Pipet 25 mL cuka encer ke erlenmeyer, tambahkan 2-3 tetes fenolftalein.</li>
+    <li>Alirkan NaOH sambil menggoyang erlenmeyer. Mendekati titik akhir, teteskan satu per satu.</li>
+    <li>Hentikan ketika warna merah muda pucat bertahan sekitar 30 detik. Catat volume akhir.</li>
+    <li>Ulangi sampai diperoleh tiga hasil yang selisihnya tidak lebih dari 0,10 mL.</li>
+  </ol>
+
+  <h2>Data pengamatan</h2>
+  <p>Salin tabel ini ke buku praktikum.</p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Percobaan</th>
+        <th scope="col">Volume awal (mL)</th>
+        <th scope="col">Volume akhir (mL)</th>
+        <th scope="col">NaOH terpakai (mL)</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (trial of [1, 2, 3]; track trial) {
+        <tr>
+          <th scope="row">{{ trial }}</th>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+      }
+    </tbody>
+  </table>
+
+  <h2>Menghitung kadar</h2>
+  <p class="formula">M cuka encer = M NaOH × V NaOH rata-rata ÷ 25 mL</p>
+  <p class="formula">Kadar (% b/v) = M cuka encer × 10 × 60 g/mol ÷ 10</p>
+  <p>
+    Angka 10 pertama adalah faktor pengenceran, 60 g/mol massa molar asam asetat, dan pembagi 10 mengubah g/L menjadi
+    g per 100 mL.
+  </p>
+  <p>
+    Contoh: NaOH 0,1 M terpakai rata-rata 16,70 mL. M cuka encer = 0,1 × 16,70 ÷ 25 = 0,0668 M, sehingga kadar cuka =
+    0,0668 × 10 × 60 ÷ 10 = 4,01%.
+  </p>
+
+  <h2>Kesimpulan dan laporan</h2>
+  <ul>
+    <li>Berapa kadar asam asetat hasil percobaanmu? Apakah sesuai dengan label?</li>
+    <li>Mengapa dipakai fenolftalein, bukan metil orange?</li>
+    <li>Sebutkan sumber kesalahan yang mungkin terjadi dan cara menguranginya.</li>
+    <li>Gambarkan kurva titrasi dari data percobaan, lalu sajikan hasilnya di depan kelas.</li>
+  </ul>
+  <p class="actions">
+    <a class="action" routerLink="/kalkulator">Kalkulator</a>
+    <a class="action" routerLink="/materi/kurva-titrasi" [queryParams]="{ jenis: 'wa-sb' }">Kurva cuka dan NaOH</a>
+  </p>
+</app-page>

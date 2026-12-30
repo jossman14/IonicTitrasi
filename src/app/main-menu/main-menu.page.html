@@ -1,60 +1,30 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-menu-button></ion-menu-button>
-    </ion-buttons>
-    <ion-title>Main Menu</ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content>
-  <ion-grid>
-    <ion-row>
-      <ion-col class="text-center">
-        <h3 id="judulMainMenu">Chemistry is Fun</h3>
-      </ion-col>
-    </ion-row>
-    <div class="row">
-      <div class="col-6">
-        <div class="text-center border border-primary rounded p-4">
-          <ion-button routerLink="/kd" routerDirection="root">KD</ion-button>
-        </div>
-      </div>
-      <div class="col-6">
-        <div class="text-center border border-primary rounded p-4">
-          <ion-button routerLink="/ipk" routerDirection="root">IPK</ion-button>
-        </div>
-      </div>
-    </div>
-    <div class="row mt-2">
-      <div class="col-6">
-        <div class="text-center border border-primary rounded p-4">
-          <ion-button routerLink="/materi" routerDirection="root"
-            >Materi</ion-button
-          >
-        </div>
-      </div>
-      <div class="col-6">
-        <div class="text-center border border-primary rounded p-4">
-          <ion-button routerLink="/uji" routerDirection="root">Uji</ion-button>
-        </div>
-      </div>
-    </div>
-    <div class="row mt-2">
-      <div class="col-6">
-        <div class="text-center border border-primary rounded p-4">
-          <ion-button routerLink="/pengembang" routerDirection="root"
-            >dev
-          </ion-button>
-        </div>
-      </div>
-      <div class="col-6">
-        <div class="text-center border border-primary rounded p-4">
-          <ion-button routerLink="/kalkulator" routerDirection="root"
-            >kalkulator</ion-button
-          >
-        </div>
-      </div>
-    </div>
-  </ion-grid>
-</ion-content>
+<app-page heading="Chemistry is Fun" bar="Beranda">
+  <p class="lead">Belajar titrasi asam basa: baca materinya, coba kurvanya, siapkan praktikum, lalu uji pemahamanmu.</p>
+  <ol class="path">
+    <li>
+      <a routerLink="/kd">Kompetensi Dasar</a>
+      <span>Apa yang akan kamu kuasai (KD 3.13 dan 4.13).</span>
+    </li>
+    <li>
+      <a routerLink="/ipk">Indikator Pencapaian</a>
+      <span>Tanda bahwa kamu sudah paham.</span>
+    </li>
+    <li>
+      <a routerLink="/materi">Materi</a>
+      <span>Titrasi, titik ekuivalen, indikator, dan kurva.</span>
+    </li>
+    <li>
+      <a routerLink="/materi/praktikum">Praktikum</a>
+      <span>Menentukan kadar asam asetat dalam cuka.</span>
+    </li>
+    <li>
+      <a routerLink="/kalkulator">Kalkulator</a>
+      <span>Hitung konsentrasi, volume, dan pH.</span>
+    </li>
+    <li>
+      <a routerLink="/uji">Uji Pemahaman</a>
+      <span>Soal pilihan ganda dengan pembahasan.</span>
+    </li>
+  </ol>
+  <p class="small"><a routerLink="/pengembang">Tentang pengembang</a></p>
+</app-page>

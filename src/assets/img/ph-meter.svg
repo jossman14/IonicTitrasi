@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<style>.bg{fill:#fff;stroke:#d3dedc;stroke-width:3}
+.ink{stroke:#2f474e;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.thin{stroke:#2f474e;stroke-width:3;stroke-linecap:round;fill:none}
+.lead{stroke:#6b8087;stroke-width:3;stroke-linecap:round;fill:none}
+.glass{fill:#eef6f7}
+.water{fill:#cfe4ea}
+.metal{fill:#6d848b}
+.dark{fill:#3f565d}
+.paper{fill:#fbfaf5;stroke:#9fb0b4;stroke-width:3}
+.bench{stroke:#9fb0b4;stroke-width:6;stroke-linecap:round}
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#13252b;font-size:42px}
+.b{font-weight:700}
+@media (prefers-color-scheme:dark){
+.bg{fill:#17262b;stroke:#2c3d42}
+.ink,.thin{stroke:#c3d5d8}
+.lead{stroke:#8ba2a8}
+.glass{fill:#1e3238}
+.water{fill:#33535e}
+.metal{fill:#8aa0a6}
+.dark{fill:#b4c6ca}
+.paper{fill:#e8eeec;stroke:#8ba2a8}
+.bench{stroke:#4c646b}
+text{fill:#e8f0ef}
+}</style>
+<rect class="bg" x="2" y="2" width="1196" height="896" rx="32"/>
+<path class="bench" d="M60 836H1140"/>
+<rect class="metal" x="90" y="400" width="480" height="432" rx="30"/>
+<rect x="130" y="442" width="400" height="220" rx="14" fill="#d9ead3" stroke="#13252b" stroke-width="5"/>
+<text x="330" y="622" text-anchor="middle" style="fill:#13252b;font-size:128px;font-weight:700">7,00</text>
+<text x="154" y="494" style="fill:#13252b;font-size:44px;font-weight:700">pH</text>
+<text x="506" y="494" text-anchor="end" style="fill:#13252b;font-size:36px">25 °C</text>
+<rect x="150" y="710" width="96" height="58" rx="14" fill="#eef4f4"/>
+<rect x="282" y="710" width="96" height="58" rx="14" fill="#eef4f4"/>
+<rect x="414" y="710" width="96" height="58" rx="14" fill="#b3195f"/>
+<rect class="dark" x="296" y="374" width="68" height="28" rx="6"/>
+<rect class="metal" x="960" y="804" width="170" height="30" rx="8"/>
+<rect class="metal" x="1076" y="300" width="20" height="510" rx="8"/>
+<path class="glass" d="M712 540V810Q712 832 734 832H928Q950 832 950 810V540Z"/>
+<path class="water" d="M712 630H950V810Q950 832 928 832H734Q712 832 712 810Z"/>
+<path class="glass" d="M804 280H858V742H804Z"/>
+<circle class="glass" cx="831" cy="766" r="34"/>
+<path class="water" d="M807 410H855V742H807Z"/><circle class="water" cx="831" cy="766" r="31"/>
+<path class="thin" d="M820 290V760M842 290V760"/>
+<path stroke="#b3195f" stroke-width="7" stroke-linecap="round" d="M831 290V766"/>
+<path class="ink" d="M804 280V740M858 280V740M804 740C793 750 797 800 831 800C865 800 869 750 858 740"/>
+<circle class="dark" cx="856" cy="700" r="9"/>
+<path class="thin" d="M712 630H804M858 630H950"/>
+<path class="ink" d="M700 540H712V810Q712 832 734 832H928Q950 832 950 810V540H962"/>
+<rect class="dark" x="792" y="212" width="78" height="76" rx="12"/>
+<path class="ink" style="stroke-width:12" d="M831 212C831 80 620 110 520 190C440 254 330 260 330 374"/>
+<rect class="dark" x="862" y="340" width="220" height="18" rx="6"/>
+<rect class="dark" x="1060" y="324" width="52" height="50" rx="8"/>
+<rect class="dark" x="796" y="330" width="72" height="38" rx="10"/>
+</svg>
