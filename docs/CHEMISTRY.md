@@ -51,8 +51,14 @@ Berkas ini untuk ditinjau pemilik materi.
 
 ## Gambar
 
-- Enam gambar materi ditautkan ke `cdn.imgpaste.net`. Nama host itu sudah tidak ada (diperiksa 30 Desember 2026, tidak ada
-  arsip untuk tiga alamat yang dicek), jadi halaman menampilkan "Gambar belum tersedia". Asal dan lisensinya tidak diketahui.
+- Enam gambar materi dulu ditautkan ke `cdn.imgpaste.net`, host yang sudah tidak ada. Penggantinya SVG buatan sendiri di
+  `src/assets/img/`. Gambar bersifat skematis; mohon guru memeriksanya, terutama warna berikut:
+  - Kunyit: kuning (asam), merah kecokelatan (basa). Bunga sepatu: merah, hijau. Kol merah: merah muda, hijau. Warna
+    ekstrak bergantung pada pH persis dan cara ekstraksi. Hydrangea tidak digambar karena yang lazim diketahui adalah
+    warna bunganya mengikuti pH tanah, bukan warna ekstraknya.
+  - Indikator universal: urutan merah (pH 0-2), jingga (3-5), kuning (6), hijau (7), biru (8-11), ungu (12-14). Nuansanya
+    berbeda antarmerek; cocokkan dengan bagan pada kemasan yang dipakai di kelas.
+  - Label cuka "asam asetat 4%" adalah contoh, mengikuti praktikum.
 - Halaman Pengembang menautkan ilustrasi dari `i.pinimg.com` (Pinterest). Pembuat dan lisensinya tidak diketahui, sehingga
   tidak disalin ke repo; diganti inisial.
-- `src/assets/icon/*` dan `resources/*.png` masih ikon bawaan Ionic (MIT, bagian dari templat).
+- `src/assets/icon/*` dan `resources/*.png`: ikon buatan sendiri (tetes titran di atas labu erlenmeyer berisi larutan merah muda).

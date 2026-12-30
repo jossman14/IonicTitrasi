@@ -336,6 +336,7 @@ ion-back-button:focus-visible {
 }
 .page figure img {
   max-width: 100%;
+  height: auto;
 }
 .figure-missing {
   margin: 0;

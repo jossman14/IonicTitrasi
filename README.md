@@ -13,7 +13,8 @@ berjalan luring setelah kunjungan pertama.
 - Uji pemahaman 12 soal dengan pembahasan
 - Halaman pengembang
 
-Halaman video masih kosong karena tidak ada tautan video di repo. Gambar materi juga belum ada (tautan lamanya mati).
+Halaman video masih kosong karena tidak ada tautan video di repo. Gambar materi adalah SVG di `src/assets/img/`
+(pengganti tautan lama yang mati).
 
 ## Menjalankan
 

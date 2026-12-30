@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<style>.bg{fill:#fff;stroke:#d3dedc;stroke-width:3}
+.ink{stroke:#2f474e;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.thin{stroke:#2f474e;stroke-width:3;stroke-linecap:round;fill:none}
+.lead{stroke:#6b8087;stroke-width:3;stroke-linecap:round;fill:none}
+.glass{fill:#eef6f7}
+.water{fill:#cfe4ea}
+.metal{fill:#6d848b}
+.dark{fill:#3f565d}
+.paper{fill:#fbfaf5;stroke:#9fb0b4;stroke-width:3}
+.bench{stroke:#9fb0b4;stroke-width:6;stroke-linecap:round}
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#13252b;font-size:42px}
+.b{font-weight:700}
+@media (prefers-color-scheme:dark){
+.bg{fill:#17262b;stroke:#2c3d42}
+.ink,.thin{stroke:#c3d5d8}
+.lead{stroke:#8ba2a8}
+.glass{fill:#1e3238}
+.water{fill:#33535e}
+.metal{fill:#8aa0a6}
+.dark{fill:#b4c6ca}
+.paper{fill:#e8eeec;stroke:#8ba2a8}
+.bench{stroke:#4c646b}
+text{fill:#e8f0ef}
+}</style>
+<rect class="bg" x="2" y="2" width="1196" height="896" rx="32"/>
+<text x="450" y="84" text-anchor="middle" class="b" style="font-size:48px">asam</text>
+<text x="720" y="84" text-anchor="middle" class="b" style="font-size:48px">netral</text>
+<text x="990" y="84" text-anchor="middle" class="b" style="font-size:48px">basa</text>
+<rect fill="#d93a55" x="70" y="180" width="44" height="170" rx="4"/>
+<text x="140" y="250" text-anchor="start">lakmus</text>
+<text x="140" y="300" text-anchor="start" class="b">merah</text>
+<path class="glass" d="M360 200V420Q360 440 380 440H520Q540 440 540 420V200Z"/>
+<path class="water" d="M360 280H540V420Q540 440 520 440H380Q360 440 360 420Z"/>
+<rect fill="#d93a55" x="427" y="120" width="46" height="160"/>
+<rect fill="#d93a55" x="427" y="280" width="46" height="130"/>
+<path class="thin" d="M360 280H427M473 280H540"/>
+<path class="ink" d="M350 200H360V420Q360 440 380 440H520Q540 440 540 420V200H550"/>
+<path class="glass" d="M630 200V420Q630 440 650 440H790Q810 440 810 420V200Z"/>
+<path class="water" d="M630 280H810V420Q810 440 790 440H650Q630 440 630 420Z"/>
+<rect fill="#d93a55" x="697" y="120" width="46" height="160"/>
+<rect fill="#d93a55" x="697" y="280" width="46" height="130"/>
+<path class="thin" d="M630 280H697M743 280H810"/>
+<path class="ink" d="M620 200H630V420Q630 440 650 440H790Q810 440 810 420V200H820"/>
+<path class="glass" d="M900 200V420Q900 440 920 440H1060Q1080 440 1080 420V200Z"/>
+<path class="water" d="M900 280H1080V420Q1080 440 1060 440H920Q900 440 900 420Z"/>
+<rect fill="#d93a55" x="967" y="120" width="46" height="160"/>
+<rect fill="#3f63c4" x="967" y="280" width="46" height="130"/>
+<path class="thin" d="M900 280H967M1013 280H1080"/>
+<path class="ink" d="M890 200H900V420Q900 440 920 440H1060Q1080 440 1080 420V200H1090"/>
+<rect fill="#3f63c4" x="70" y="570" width="44" height="170" rx="4"/>
+<text x="140" y="640" text-anchor="start">lakmus</text>
+<text x="140" y="690" text-anchor="start" class="b">biru</text>
+<path class="glass" d="M360 590V810Q360 830 380 830H520Q540 830 540 810V590Z"/>
+<path class="water" d="M360 670H540V810Q540 830 520 830H380Q360 830 360 810Z"/>
+<rect fill="#3f63c4" x="427" y="510" width="46" height="160"/>
+<rect fill="#d93a55" x="427" y="670" width="46" height="130"/>
+<path class="thin" d="M360 670H427M473 670H540"/>
+<path class="ink" d="M350 590H360V810Q360 830 380 830H520Q540 830 540 810V590H550"/>
+<path class="glass" d="M630 590V810Q630 830 650 830H790Q810 830 810 810V590Z"/>
+<path class="water" d="M630 670H810V810Q810 830 790 830H650Q630 830 630 810Z"/>
+<rect fill="#3f63c4" x="697" y="510" width="46" height="160"/>
+<rect fill="#3f63c4" x="697" y="670" width="46" height="130"/>
+<path class="thin" d="M630 670H697M743 670H810"/>
+<path class="ink" d="M620 590H630V810Q630 830 650 830H790Q810 830 810 810V590H820"/>
+<path class="glass" d="M900 590V810Q900 830 920 830H1060Q1080 830 1080 810V590Z"/>
+<path class="water" d="M900 670H1080V810Q1080 830 1060 830H920Q900 830 900 810Z"/>
+<rect fill="#3f63c4" x="967" y="510" width="46" height="160"/>
+<rect fill="#3f63c4" x="967" y="670" width="46" height="130"/>
+<path class="thin" d="M900 670H967M1013 670H1080"/>
+<path class="ink" d="M890 590H900V810Q900 830 920 830H1060Q1080 830 1080 810V590H1090"/>
+<path class="lead" d="M70 478H1130"/>
+</svg>

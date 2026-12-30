@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<style>.bg{fill:#fff;stroke:#d3dedc;stroke-width:3}
+.ink{stroke:#2f474e;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.thin{stroke:#2f474e;stroke-width:3;stroke-linecap:round;fill:none}
+.lead{stroke:#6b8087;stroke-width:3;stroke-linecap:round;fill:none}
+.glass{fill:#eef6f7}
+.water{fill:#cfe4ea}
+.metal{fill:#6d848b}
+.dark{fill:#3f565d}
+.paper{fill:#fbfaf5;stroke:#9fb0b4;stroke-width:3}
+.bench{stroke:#9fb0b4;stroke-width:6;stroke-linecap:round}
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#13252b;font-size:42px}
+.b{font-weight:700}
+@media (prefers-color-scheme:dark){
+.bg{fill:#17262b;stroke:#2c3d42}
+.ink,.thin{stroke:#c3d5d8}
+.lead{stroke:#8ba2a8}
+.glass{fill:#1e3238}
+.water{fill:#33535e}
+.metal{fill:#8aa0a6}
+.dark{fill:#b4c6ca}
+.paper{fill:#e8eeec;stroke:#8ba2a8}
+.bench{stroke:#4c646b}
+text{fill:#e8f0ef}
+}</style>
+<rect class="bg" x="2" y="2" width="1196" height="896" rx="32"/>
+<g fill="#b9772e" stroke="#7d4c17" stroke-width="5" stroke-linejoin="round"><path d="M104 214Q92 168 140 160Q150 112 184 108Q212 112 198 160Q238 156 262 128Q294 116 296 146Q288 178 250 188Q272 222 248 250Q220 268 204 232Q180 250 140 244Q108 240 104 214Z"/></g><path fill="none" stroke="#7d4c17" stroke-width="4" stroke-linecap="round" d="M152 164q22 10 40 0M222 166q4 18 26 24M136 196q4 24 -4 42M186 190q6 26 -2 44M166 124q12 8 28 2"/>
+<circle cx="300" cy="232" r="48" fill="#f28a13" stroke="#7d4c17" stroke-width="7"/><circle cx="300" cy="232" r="24" fill="none" stroke="#c96405" stroke-width="5"/>
+<path fill="#3b7d46" d="M520 262Q468 262 456 306Q510 314 540 276ZM680 250Q738 246 748 290Q696 304 660 268Z"/>
+<g fill="#d7263d" stroke="#8f1426" stroke-width="5"><path transform="rotate(0 590 204)" d="M590 204C540 170 520 100 562 88Q578 82 590 92Q602 82 618 88C660 100 640 170 590 204Z"/><path transform="rotate(72 590 204)" d="M590 204C540 170 520 100 562 88Q578 82 590 92Q602 82 618 88C660 100 640 170 590 204Z"/><path transform="rotate(144 590 204)" d="M590 204C540 170 520 100 562 88Q578 82 590 92Q602 82 618 88C660 100 640 170 590 204Z"/><path transform="rotate(216 590 204)" d="M590 204C540 170 520 100 562 88Q578 82 590 92Q602 82 618 88C660 100 640 170 590 204Z"/><path transform="rotate(288 590 204)" d="M590 204C540 170 520 100 562 88Q578 82 590 92Q602 82 618 88C660 100 640 170 590 204Z"/></g>
+<circle cx="590" cy="204" r="20" fill="#8f1426"/>
+<path fill="none" stroke="#f4a3ad" stroke-width="10" stroke-linecap="round" d="M590 204Q640 180 694 118"/><g fill="#f2c230"><circle cx="660" cy="140" r="9"/><circle cx="678" cy="146" r="9"/><circle cx="665" cy="160" r="9"/><circle cx="681" cy="115" r="9"/><circle cx="696" cy="134" r="9"/></g><g fill="#8f1426"><circle cx="701" cy="102" r="8"/><circle cx="714" cy="114" r="8"/><circle cx="694" cy="94" r="8"/></g>
+<circle cx="980" cy="194" r="112" fill="#6d2c7f" stroke="#451952" stroke-width="7"/><path fill="none" stroke="#efe4f2" stroke-width="7" stroke-linecap="round" d="M980 300V206M980 260C940 250 906 224 900 184C896 150 916 130 930 140M980 260C1020 248 1054 222 1060 180C1064 148 1044 132 1030 144M980 228C956 214 934 190 940 160C946 138 964 142 962 160M980 228C1004 212 1028 186 1020 156C1012 136 996 142 1000 162M980 206C964 180 962 150 980 112M900 184C884 168 884 150 892 138M1060 180C1074 166 1076 148 1070 138M930 140C926 116 946 102 958 110M1030 144C1036 118 1014 100 1002 110"/>
+<text x="220" y="394" text-anchor="middle" class="b" style="font-size:46px">Kunyit</text>
+<path class="glass" d="M102.0 436V730.0A42.0 42.0 0 0 0 186.0 730.0V436Z"/>
+<path fill="#f6c915" d="M102.0 560V730.0A42.0 42.0 0 0 0 186.0 730.0V560Z"/>
+<path class="ink" d="M102.0 436V730.0A42.0 42.0 0 0 0 186.0 730.0V436M92.0 436H196.0"/>
+<text x="144" y="836" text-anchor="middle">asam</text>
+<path class="glass" d="M254.0 436V730.0A42.0 42.0 0 0 0 338.0 730.0V436Z"/>
+<path fill="#a63a1b" d="M254.0 560V730.0A42.0 42.0 0 0 0 338.0 730.0V560Z"/>
+<path class="ink" d="M254.0 436V730.0A42.0 42.0 0 0 0 338.0 730.0V436M244.0 436H348.0"/>
+<text x="296" y="836" text-anchor="middle">basa</text>
+<text x="600" y="394" text-anchor="middle" class="b" style="font-size:46px">Bunga sepatu</text>
+<path class="glass" d="M482.0 436V730.0A42.0 42.0 0 0 0 566.0 730.0V436Z"/>
+<path fill="#d7263d" d="M482.0 560V730.0A42.0 42.0 0 0 0 566.0 730.0V560Z"/>
+<path class="ink" d="M482.0 436V730.0A42.0 42.0 0 0 0 566.0 730.0V436M472.0 436H576.0"/>
+<text x="524" y="836" text-anchor="middle">asam</text>
+<path class="glass" d="M634.0 436V730.0A42.0 42.0 0 0 0 718.0 730.0V436Z"/>
+<path fill="#3c7a3a" d="M634.0 560V730.0A42.0 42.0 0 0 0 718.0 730.0V560Z"/>
+<path class="ink" d="M634.0 436V730.0A42.0 42.0 0 0 0 718.0 730.0V436M624.0 436H728.0"/>
+<text x="676" y="836" text-anchor="middle">basa</text>
+<text x="980" y="394" text-anchor="middle" class="b" style="font-size:46px">Kol merah</text>
+<path class="glass" d="M862.0 436V730.0A42.0 42.0 0 0 0 946.0 730.0V436Z"/>
+<path fill="#e0417f" d="M862.0 560V730.0A42.0 42.0 0 0 0 946.0 730.0V560Z"/>
+<path class="ink" d="M862.0 436V730.0A42.0 42.0 0 0 0 946.0 730.0V436M852.0 436H956.0"/>
+<text x="904" y="836" text-anchor="middle">asam</text>
+<path class="glass" d="M1014.0 436V730.0A42.0 42.0 0 0 0 1098.0 730.0V436Z"/>
+<path fill="#1f8f6a" d="M1014.0 560V730.0A42.0 42.0 0 0 0 1098.0 730.0V560Z"/>
+<path class="ink" d="M1014.0 436V730.0A42.0 42.0 0 0 0 1098.0 730.0V436M1004.0 436H1108.0"/>
+<text x="1056" y="836" text-anchor="middle">basa</text>
+<path class="lead" d="M410 60V840M790 60V840"/>
+</svg>

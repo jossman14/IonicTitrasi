@@ -6,7 +6,7 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
   template: `
     <figure>
       @if (src()) {
-        <img [src]="src()" [alt]="caption()" />
+        <img [src]="src()" [alt]="alt() || caption()" width="1200" height="900" />
       } @else {
         <p class="figure-missing">Gambar belum tersedia.</p>
       }
@@ -18,4 +18,5 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 export class FigureComponent {
   readonly caption = input.required<string>();
   readonly src = input('');
+  readonly alt = input('');
 }
