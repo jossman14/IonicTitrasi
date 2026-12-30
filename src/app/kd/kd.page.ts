@@ -1,15 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+import { PageComponent } from '../page.component';
 
 @Component({
   selector: 'app-kd',
+  imports: [PageComponent, RouterLink],
   templateUrl: './kd.page.html',
-  styleUrls: ['./kd.page.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class KDPage implements OnInit {
-
-  constructor() { }
-
-  ngOnInit() {
-  }
-
-}
+export class KdPage {}

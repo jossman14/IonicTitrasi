@@ -1,31 +1,18 @@
-# Specifies intentionally untracked files to ignore when using Git
-# http://git-scm.com/docs/gitignore
-
 *~
 *.sw[mnpcod]
-.tmp
+*.log
 *.tmp
-*.tmp.*
-*.sublime-project
-*.sublime-workspace
 .DS_Store
 Thumbs.db
-UserInterfaceState.xcuserstate
-$RECYCLE.BIN/
 
-*.log
-log.txt
-npm-debug.log*
-
+/.angular
 /.idea
-/.ionic
-/.sass-cache
-/.sourcemaps
-/.versions
 /.vscode
-/coverage
-/dist
 /node_modules
-/platforms
-/plugins
 /www
+/coverage
+/test-results
+/playwright-report
+# Folder platform Capacitor dibuat di komputer masing-masing lewat `npx cap add`.
+/android
+/ios

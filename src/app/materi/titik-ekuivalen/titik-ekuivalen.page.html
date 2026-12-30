@@ -1,101 +1,37 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-menu-button></ion-menu-button>
-    </ion-buttons>
-    <ion-title>Titik Ekuivalen</ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content>
-  <div class="container">
-    <div class="row">
-      <div class="col">
-        <h4 class="text-center">Titik Ekuivalen</h4>
-        <div class="row mt-3">
-          <div class="col">
-            <ion-img
-              src="https://cdn.imgpaste.net/2020/03/02/oYHRS.png"
-              class="img-thumbnail"
-            ></ion-img>
-            <h6 class="text-center">video belum tak tambahin :D</h6>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col">
-            <div class="card p-3">
-              <p class="text-justify">
-                Pada saat titik ekuivalen, maka mol-ekuivalent asam akan sama
-                dengan mol-ekuivalent basa, maka hal ini dapat kita tulis
-                sebagai berikut:
-                <span class="d-block alert alert-info text-center"
-                  >n x M x V asam = n x M x V basa
-                  <a
-                    class="btn btn-primary "
-                    routerLink="/kalkulator"
-                    routerDirection="root"
-                    >Kalkulator</a
-                  ></span
-                >
-                <span class="d-block alert alert-secondary">
-                  keterangan : <br />
-                  V = Volume <br />
-                  M = Molaritas <br />
-                  n = jumlah ion H<sup>+</sup> (pada asam) atau OH<sup>-</sup>
-                  (pada basa)
-                </span>
-                Titik ekuivalen dapat ditentukan dengan menggunakan indikator
-                yang mempunyai trayek perubahan pH dengan titik ekuivalen
-                termasuk didalamnya (Supardi et al, 2014).
-              </p>
-              <p class="text-justify">
-                Titrasi dihentikan tepat pada saat indikator asam-basa
-                menunjukkan perubahan warna. Saat indikator menunjukkan
-                perubahan warna disebut titik akhir titrasi (Brady et al, 2015).
-                Sangat sukar untuk menentukan berakhirnya titrasi tepat pada
-                titik ekuivalen, karena indikator tidak hanya mengalami
-                perubahan warna pada titik ekuivalen saya, melainkan pada daerah
-                yang disebut trayek perubahan warna. Oleh karena itu biasanya
-                titrasi diakhiri pada suatu pH tertentu yang diperbolehkan.
-                Pemilihan indikator menjadi hal yang sangat penting karena habis
-                mengalami perubahan warna pada titik ekuivalennya dan tidak
-                boleh mengalami perubahan warna diluar titik ekuivalennya
-                (Supardi et al, 2014).
-              </p>
-              <p class="text-justify">
-                Indikator asam-basa merupakan zat atau substansi yang dapat
-                merubah warna. Titik akhir dari sebuah titrasi dapat dideteksi
-                ketika warna dari larutan tersebut berubah secara drastis
-                (terjadi perubahan warna). Kebanyakan pewarna yang digunakan
-                sebagai indikator asam-basa merupakan asam lemah (Brady et al,
-                2015). Indikator biasanya basa atau asam organik, yang mempunyai
-                warna berbeda dalam suasana asam atau basa (Supardi et al,
-                2014).
-                <span class="d-block alert alert-info text-center">
-                  H In <em>(aq)</em> ⇌ H<sup>+</sup> <em>(aq)</em> + In
-                  <em>(aq)</em></span
-                >
-              </p>
-              <p class="text-justify">
-                Indikator asam basa dibedakan menjadi dua, yaitu
-                <a
-                  class="btn btn-primary "
-                  routerLink="/materi/indikator-alami"
-                  routerDirection="root"
-                  >Indikator Alami</a
-                >
-                dan
-                <a
-                  class="btn btn-primary mt-2 "
-                  routerLink="/materi/indikator-buatan"
-                  routerDirection="root"
-                  >Indikator Buatan</a
-                >
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</ion-content>
+<app-page heading="Titik Ekuivalen" back="/materi">
+  <p>Pada titik ekuivalen, mol ekuivalen asam sama dengan mol ekuivalen basa, sehingga dapat ditulis:</p>
+  <p class="formula">n × M × V (asam) = n × M × V (basa)</p>
+  <dl class="codes">
+    <dt>V</dt>
+    <dd>volume</dd>
+    <dt>M</dt>
+    <dd>molaritas</dd>
+    <dt>n</dt>
+    <dd>jumlah ion H<sup>+</sup> (pada asam) atau OH<sup>-</sup> (pada basa)</dd>
+  </dl>
+  <p><a class="action" routerLink="/kalkulator">Hitung dengan kalkulator</a></p>
+  <p>
+    Titik ekuivalen dapat diperkirakan dengan indikator yang trayek perubahan pH-nya mencakup pH titik ekuivalen
+    (Supardi et al, 2014).
+  </p>
+  <h2>Titik akhir titrasi</h2>
+  <p>
+    Titrasi dihentikan tepat ketika indikator asam basa berubah warna. Saat itu disebut titik akhir titrasi (Brady et
+    al, 2015). Sangat sukar menghentikan titrasi tepat di titik ekuivalen, karena indikator tidak berubah warna pada
+    satu nilai pH saja, melainkan pada suatu daerah yang disebut trayek perubahan warna. Karena itu titrasi biasanya
+    diakhiri pada pH tertentu yang masih diperbolehkan. Pemilihan indikator sangat penting: indikator harus berubah
+    warna di sekitar titik ekuivalen, bukan jauh di luarnya (Supardi et al, 2014).
+  </p>
+  <h2>Cara kerja indikator</h2>
+  <p>
+    Indikator asam basa adalah zat yang warnanya berubah mengikuti pH. Kebanyakan pewarna yang digunakan sebagai
+    indikator merupakan asam lemah (Brady et al, 2015); indikator biasanya berupa basa atau asam organik yang warnanya
+    berbeda dalam suasana asam dan basa (Supardi et al, 2014).
+  </p>
+  <p class="formula">HIn (aq) ⇌ H<sup>+</sup> (aq) + In<sup>−</sup> (aq)</p>
+  <p>Bentuk HIn dan In<sup>−</sup> berbeda warna. Indikator asam basa dibedakan menjadi dua:</p>
+  <p class="actions">
+    <a class="action" routerLink="/materi/indikator-alami">Indikator alami</a>
+    <a class="action" routerLink="/materi/indikator-buatan">Indikator buatan</a>
+  </p>
+</app-page>

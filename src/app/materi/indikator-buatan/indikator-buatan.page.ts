@@ -1,15 +1,13 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+import { FigureComponent } from '../../figure.component';
+import { PageComponent } from '../../page.component';
 
 @Component({
   selector: 'app-indikator-buatan',
+  imports: [PageComponent, RouterLink, FigureComponent],
   templateUrl: './indikator-buatan.page.html',
-  styleUrls: ['./indikator-buatan.page.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class IndikatorBuatanPage implements OnInit {
-
-  constructor() { }
-
-  ngOnInit() {
-  }
-
-}
+export class IndikatorBuatanPage {}

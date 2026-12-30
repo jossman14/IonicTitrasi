@@ -1,10 +1,72 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-menu-button></ion-menu-button>
-    </ion-buttons>
-    <ion-title>Uji Pemahaman</ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content> </ion-content>
+<app-page heading="Uji Pemahaman" bar="Uji Pemahaman">
+  @if (!finished()) {
+    <h2 class="quiz-heading" tabindex="-1">Soal {{ index() + 1 }} dari {{ total }}</h2>
+    <progress [value]="answers().length" [max]="total" aria-label="Soal yang sudah dijawab"></progress>
+    <form (submit)="check($event)">
+      @for (q of [question()]; track q.question) {
+        <fieldset class="options">
+          <legend>{{ q.question }}</legend>
+          @for (option of q.options; track option) {
+            <label
+              class="option"
+              [class.correct]="checked() && $index === q.answer"
+              [class.wrong]="checked() && $index === chosen() && $index !== q.answer"
+            >
+              <input
+                type="radio"
+                name="jawaban"
+                [value]="$index"
+                [checked]="chosen() === $index"
+                [disabled]="checked()"
+                (change)="chosen.set($index)"
+              />
+              <span>{{ option }}</span>
+              @if (checked() && $index === q.answer) {
+                <span class="mark">jawaban benar</span>
+              } @else if (checked() && $index === chosen()) {
+                <span class="mark">pilihanmu</span>
+              }
+            </label>
+          }
+        </fieldset>
+      }
+      @if (!checked()) {
+        <button type="submit" class="action primary" [disabled]="chosen() === null">Periksa jawaban</button>
+      }
+    </form>
+    @if (checked()) {
+      <div
+        class="notice feedback"
+        tabindex="-1"
+        [class.ok]="chosen() === question().answer"
+        [class.error]="chosen() !== question().answer"
+      >
+        <p>
+          <strong>{{ chosen() === question().answer ? 'Benar.' : 'Belum tepat.' }}</strong>
+        </p>
+        <p>{{ question().explanation }}</p>
+      </div>
+      <button type="button" class="action primary" (click)="next()">
+        {{ index() + 1 === total ? 'Lihat hasil' : 'Soal berikutnya' }}
+      </button>
+    }
+  } @else {
+    <h2 class="quiz-heading" tabindex="-1">Hasil: {{ score() }} dari {{ total }} benar</h2>
+    @if (missed().length) {
+      <p>Baca lagi pembahasan soal yang belum tepat.</p>
+      @for (q of missed(); track q.question) {
+        <div class="panel">
+          <p><strong>{{ q.question }}</strong></p>
+          <p>Jawabanmu: {{ q.options[q.given] }}. Jawaban benar: {{ q.options[q.answer] }}.</p>
+          <p class="small">{{ q.explanation }}</p>
+        </div>
+      }
+    } @else {
+      <p>Semua jawabanmu benar.</p>
+    }
+    <p class="actions">
+      <button type="button" class="action primary" (click)="restart()">Ulangi</button>
+      <a class="action" routerLink="/materi">Buka materi</a>
+    </p>
+  }
+</app-page>

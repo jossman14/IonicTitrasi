@@ -1,15 +1,11 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+
+import { PageComponent } from '../page.component';
 
 @Component({
   selector: 'app-pengembang',
+  imports: [PageComponent],
   templateUrl: './pengembang.page.html',
-  styleUrls: ['./pengembang.page.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class PengembangPage implements OnInit {
-
-  constructor() { }
-
-  ngOnInit() {
-  }
-
-}
+export class PengembangPage {}

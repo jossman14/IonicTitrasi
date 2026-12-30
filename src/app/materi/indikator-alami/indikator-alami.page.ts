@@ -1,15 +1,13 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+import { FigureComponent } from '../../figure.component';
+import { PageComponent } from '../../page.component';
 
 @Component({
   selector: 'app-indikator-alami',
+  imports: [PageComponent, RouterLink, FigureComponent],
   templateUrl: './indikator-alami.page.html',
-  styleUrls: ['./indikator-alami.page.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class IndikatorAlamiPage implements OnInit {
-
-  constructor() { }
-
-  ngOnInit() {
-  }
-
-}
+export class IndikatorAlamiPage {}

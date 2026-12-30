@@ -1,74 +1,25 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-menu-button></ion-menu-button>
-    </ion-buttons>
-    <ion-title>Indikator Buatan</ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content>
-  <div class="container">
-    <div class="row">
-      <div class="col">
-        <h4 class="text-center">Indikator Alami</h4>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="col">
-        <div class="card p-3">
-          <p class="text-justify">
-            Indikator buatan, yaitu kertas lakmus dan pH meter. Lakmus merupakan
-            salah satu indikator yang praktis untuk digunakan. Lakmus berasal
-            dari spesies lumut kerak yang berbentuk larutan atau kertas. Lakmus
-            yang sering digunakan berbentuk kertas, karena dapat menghasilkan
-            perubahan warna yang jelas dan lebih sukar teroksidasi. Lakmus juga
-            termasuk indikator tunggal yang hanya dapat membedakan larutan yang
-            bersifat asam atau basa, tetapi tidak dapat menentukan harga pH atau
-            pOH. Kertas lakmus ada dua macam, yaitu lakmus merah dan lakmus
-            biru.
-          </p>
-          <p class="text-justify">
-            Kertas lakmus merah berubah menjadi biru dalam larutan basa dan pada
-            larutan asam atau netral warnanya tidak berubah (tetap merah).
-            Sedangkan kertas lakmus biru berubah menjadi warna merah dalam
-            larutan asam dan pada larutan basa atau netral warnanya tidak
-            berubah (tetap biru). Berbeda dengan menggunakan kertas lakmus,
-            kertas indikator universal dan indikator cair bisa digunakan untuk
-            mengetahui sifat asam atau basa dan pH suatu zat. pH meter merupakan
-            suatu alat elektronik yang digunakan untuk mengukur pH dalam suatu
-            cairan.
-          </p>
-        </div>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col">
-        <ion-img
-          src="https://cdn.imgpaste.net/2020/03/02/oYBuE.png"
-          class="img-thumbnail"
-        ></ion-img>
-        <h6 class="text-center text-capitalize">kertas lakmus</h6>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col">
-        <ion-img
-          src="https://cdn.imgpaste.net/2020/03/02/oYwmm.png"
-          class="img-thumbnail"
-        ></ion-img>
-        <h6 class="text-center text-capitalize">indikator universal</h6>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col">
-        <ion-img
-          src="https://cdn.imgpaste.net/2020/03/02/oYldq.png"
-          class="img-thumbnail"
-        ></ion-img>
-        <h6 class="text-center">pH meter</h6>
-      </div>
-    </div>
-  </div>
-</ion-content>
+<app-page heading="Indikator Buatan" back="/materi">
+  <p>
+    Indikator buatan di laboratorium antara lain fenolftalein, metil orange, dan bromotimol biru (lihat
+    <a routerLink="/materi/indikator-as-ba">tabel indikator</a>). Untuk mengetahui sifat larutan juga dipakai kertas
+    lakmus, indikator universal, dan pH meter.
+  </p>
+  <h2>Lakmus</h2>
+  <p>
+    Lakmus praktis digunakan. Zat warnanya berasal dari lumut kerak (jadi sebenarnya zat warna alami), tersedia sebagai
+    larutan atau kertas. Kertas lebih sering dipakai karena perubahan warnanya jelas dan lebih sukar teroksidasi.
+    Lakmus hanya membedakan larutan asam atau basa, tidak menentukan harga pH atau pOH.
+  </p>
+  <p>
+    Kertas lakmus merah berubah menjadi biru dalam larutan basa, dan tetap merah dalam larutan asam atau netral. Kertas
+    lakmus biru berubah menjadi merah dalam larutan asam, dan tetap biru dalam larutan basa atau netral.
+  </p>
+  <app-figure caption="Kertas lakmus merah dan biru" />
+  <h2>Indikator universal dan pH meter</h2>
+  <p>
+    Berbeda dengan lakmus, kertas indikator universal dan indikator cair dapat dipakai untuk mengetahui sifat asam atau
+    basa sekaligus perkiraan pH suatu zat. pH meter bukan indikator, melainkan alat elektronik untuk mengukur pH cairan.
+  </p>
+  <app-figure caption="Indikator universal" />
+  <app-figure caption="pH meter" />
+</app-page>

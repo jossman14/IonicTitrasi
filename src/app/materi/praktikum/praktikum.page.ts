@@ -1,15 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+import { PageComponent } from '../../page.component';
 
 @Component({
   selector: 'app-praktikum',
+  imports: [PageComponent, RouterLink],
   templateUrl: './praktikum.page.html',
-  styleUrls: ['./praktikum.page.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class PraktikumPage implements OnInit {
-
-  constructor() { }
-
-  ngOnInit() {
-  }
-
-}
+export class PraktikumPage {}

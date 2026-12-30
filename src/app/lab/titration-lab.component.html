@@ -1,0 +1,164 @@
+<form class="panel fields" (submit)="$event.preventDefault()" aria-label="Data titrasi">
+  <label class="field wide">
+    <span>Jenis titrasi</span>
+    <select (change)="setType($event)">
+      @for (option of types; track option.value) {
+        <option [value]="option.value" [selected]="option.value === type()">{{ option.label }}</option>
+      }
+    </select>
+  </label>
+  <label class="field">
+    <span>Konsentrasi {{ info().analyte }} (M)</span>
+    <input type="text" inputmode="decimal" autocomplete="off" [value]="analyteM()" (input)="analyteM.set(text($event))" />
+  </label>
+  <label class="field">
+    <span>Volume di erlenmeyer (mL)</span>
+    <input type="text" inputmode="decimal" autocomplete="off" [value]="analyteMl()" (input)="analyteMl.set(text($event))" />
+  </label>
+  <label class="field">
+    <span>Konsentrasi {{ info().titrant }} di buret (M)</span>
+    <input type="text" inputmode="decimal" autocomplete="off" [value]="titrantM()" (input)="titrantM.set(text($event))" />
+  </label>
+  @if (type() !== 'sa-sb') {
+    <label class="field">
+      <span>{{ type() === 'wa-sb' ? 'Ka asam lemah' : 'Kb basa lemah' }}</span>
+      <input type="text" inputmode="text" autocomplete="off" [value]="k()" (input)="k.set(text($event))" />
+    </label>
+  }
+</form>
+
+@if (errors().length) {
+  <div class="notice error" role="alert">
+    <p><strong>Kurva belum bisa digambar.</strong></p>
+    <ul>
+      @for (error of errors(); track error) {
+        <li>{{ error }}</li>
+      }
+    </ul>
+  </div>
+}
+
+@if (result(); as r) {
+  <dl class="readouts">
+    <div>
+      <dt>Volume ekuivalen</dt>
+      <dd data-testid="ve">{{ num(r.ve) }} mL</dd>
+    </div>
+    <div>
+      <dt>pH titik ekuivalen</dt>
+      <dd data-testid="ph-eq">{{ fixed(r.phEquivalence) }}</dd>
+    </div>
+    <div>
+      <dt>pH saat ini</dt>
+      <dd data-testid="ph-now">{{ fixed(r.ph) }}</dd>
+    </div>
+  </dl>
+
+  <label class="field slider">
+    <span>Titran dari buret: <strong>{{ fixed(r.added) }} mL</strong> ({{ r.region.toLowerCase() }})</span>
+    <input
+      type="range"
+      min="0"
+      max="2"
+      step="0.002"
+      [value]="progress()"
+      [attr.aria-valuetext]="fixed(r.added) + ' mL, pH ' + fixed(r.ph)"
+      (input)="progress.set(+text($event))"
+    />
+  </label>
+
+  @if (chart(); as c) {
+    <figure class="chart">
+      <div class="plot">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" role="img" [attr.aria-labelledby]="titleId">
+          <title [attr.id]="titleId">
+            Kurva titrasi: pH terhadap volume titran. pH awal {{ fixed(table()[0].ph) }}, pH ekuivalen
+            {{ fixed(r.phEquivalence) }} pada {{ num(r.ve) }} mL.
+          </title>
+          @for (line of c.grid; track line.ph) {
+            <line class="grid" x1="0" x2="100" [attr.y1]="line.y" [attr.y2]="line.y" />
+          }
+          <rect class="band" x="0" width="100" [attr.y]="c.band.y" [attr.height]="c.band.height" />
+          <line class="equivalence" [attr.x1]="c.equivalence.x" [attr.x2]="c.equivalence.x" y1="0" y2="100" />
+          <polyline class="curve" [attr.points]="c.points" />
+        </svg>
+        <span class="dot" [style.left.%]="c.cursor.x" [style.top.%]="c.cursor.y" aria-hidden="true"></span>
+        @for (line of c.grid; track line.ph) {
+          <span class="y-label" [style.top.%]="line.y" aria-hidden="true">{{ line.ph }}</span>
+        }
+        @for (tick of c.ticks; track tick.x) {
+          <span class="x-label" [style.left.%]="tick.x" aria-hidden="true">{{ tick.label }}</span>
+        }
+        <span class="axis-y" aria-hidden="true">pH</span>
+      </div>
+      <figcaption>
+        Sumbu mendatar: volume titran (mL). Garis putus-putus: titik ekuivalen. Pita arsir: trayek
+        {{ indicator().name }}.
+      </figcaption>
+    </figure>
+  }
+
+  <div class="panel indicator">
+    <label class="field">
+      <span>Indikator</span>
+      <select (change)="indicatorIndex.set(+text($event))">
+        @for (item of indicators; track $index) {
+          <option [value]="$index" [selected]="$index === indicatorIndex()">
+            {{ item.name }} (pH {{ fixed(item.low, 1) }}-{{ fixed(item.high, 1) }})
+          </option>
+        }
+      </select>
+    </label>
+    @if (solution(); as s) {
+      <p class="flask-row">
+        <span class="flask" aria-hidden="true" [style.background]="s.color"></span>
+        <span>Warna larutan sekarang: <strong>{{ s.name }}</strong></span>
+      </p>
+    }
+    @if (indicatorCheck(); as check) {
+      <p class="notice" [class.ok]="check.verdict === 'cocok'" [class.error]="check.verdict === 'tidak'" data-testid="verdict">
+        @switch (check.verdict) {
+          @case ('cocok') {
+            <strong>Cocok.</strong>
+          }
+          @case ('cukup') {
+            <strong>Masih bisa dipakai, dengan galat kecil.</strong>
+          }
+          @default {
+            <strong>Tidak cocok.</strong>
+          }
+        }
+        @if (check.startMl >= 0 && check.endMl >= 0 && check.startMl < 4 * r.ve && check.endMl < 4 * r.ve) {
+          Warna berubah antara {{ fixed(check.startMl) }} dan {{ fixed(check.endMl) }} mL, sedangkan titik
+          ekuivalen di {{ fixed(r.ve) }} mL.
+        } @else {
+          Trayeknya tidak dilewati utuh pada titrasi ini.
+        }
+      </p>
+    }
+  </div>
+
+  <details class="panel">
+    <summary>Tabel nilai pH</summary>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Volume titran (mL)</th>
+          <th scope="col">pH</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (row of table(); track $index) {
+          <tr>
+            <td>{{ fixed(row.ml) }}</td>
+            <td>{{ fixed(row.ph) }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </details>
+
+  <p class="small">
+    Dihitung untuk 25 °C dengan larutan dianggap ideal. Pada larutan pekat, pH hasil pengukuran bisa berbeda.
+  </p>
+}

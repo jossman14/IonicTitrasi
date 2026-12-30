@@ -1,15 +1,17 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+import { INDICATORS } from '../../chemistry/indicators';
+import { formatFixed } from '../../chemistry/number';
+import { PageComponent } from '../../page.component';
 
 @Component({
   selector: 'app-indikator-as-ba',
+  imports: [PageComponent, RouterLink],
   templateUrl: './indikator-as-ba.page.html',
-  styleUrls: ['./indikator-as-ba.page.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class IndikatorAsBaPage implements OnInit {
-
-  constructor() { }
-
-  ngOnInit() {
-  }
-
+export class IndikatorAsBaPage {
+  readonly indicators = INDICATORS;
+  readonly fixed = formatFixed;
 }
